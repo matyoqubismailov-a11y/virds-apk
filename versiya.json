@@ -1,0 +1,59 @@
+{
+ "n": 9,
+ "fayl": "apk/Virds-1.9.apk",
+ "sha": "973b3e14504e6204f7d93c90e60cd24bc0c20bc0efc063333e15ef70503dc31c",
+ "hajm": 4486953,
+ "news": [
+  {
+   "n": 9,
+   "uz": [
+    "Kirishda yulduzning 8 qirrasidan 8 odatingiz chiqib, yana Virds logosiga yig'iladi",
+    "Har bir virdning oylik rejasi: qolgan kunlarga qanchadan to'g'ri kelishi, ortda yoki oldinda ekaningiz (Rejalar, Oylik)",
+    "Kun, hafta, oy va yil foizi bir joyda",
+    "Oy almashsa, jadvalda yangi hafta 1-sanadan boshlanadi",
+    "Minorani bosib, yaqindan va 360 gradus aylantirib ko'ring",
+    "Odatlarga ikonka tanlash",
+    "Do'stingiz nechta vazifadan nechtasini bajargani ko'rinadi, nomlarsiz",
+    "Haftalik ishlar endi bugungi ishlardan alohida turadi",
+    "Sozlamalar ixcham menyuga aylandi"
+   ],
+   "ru": [
+    "При входе 8 привычек вылетают из 8 лучей звезды и собираются в логотип Virds",
+    "План на месяц для каждого вирда: сколько выходит на оставшиеся дни, отстаёте вы или опережаете (Планы, Месяц)",
+    "Процент дня, недели, месяца и года в одном месте",
+    "С новым месяцем таблица начинает новую неделю с 1-го числа",
+    "Нажмите на минарет, чтобы рассмотреть его вблизи и повернуть на 360 градусов",
+    "Иконки для привычек",
+    "Видно, сколько дел из скольких выполнил друг, без названий",
+    "Недельные дела теперь отдельно от сегодняшних",
+    "Настройки стали компактным меню"
+   ]
+  },
+  {
+   "n": 8,
+   "uz": [
+    "Do'stlar bo'limi: kod orqali qo'shiling, bir-biringizning foizingiz va minorangizni ko'ring",
+    "Do'stlarga virdlaringiz nomi ko'rinmaydi, faqat ism, foiz va minora"
+   ],
+   "ru": [
+    "Раздел «Друзья»: добавляйтесь по коду и смотрите процент и минарет друг друга",
+    "Названия ваших вирдов друзьям не видны, только имя, процент и минарет"
+   ]
+  },
+  {
+   "n": 7,
+   "uz": [
+    "Kun bo'limida Taqiqlar alohida: o'zingizga cheklagan narsalar",
+    "Virdga vaqt yozish endi ixtiyoriy",
+    "Yangi versiya chiqsa, ilova o'zi xabar beradi va shu yerdan yangilaydi",
+    "Har yangilanishdan keyin nima o'zgargani ko'rsatiladi"
+   ],
+   "ru": [
+    "В разделе «День» отдельно показаны запреты: то, в чём вы себя ограничили",
+    "Указывать время для вирда теперь необязательно",
+    "Приложение само сообщает о новой версии и обновляется",
+    "После каждого обновления видно, что изменилось"
+   ]
+  }
+ ]
+}
